@@ -1,13 +1,30 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>controle-materiais</title>
+    <title>Controle Materiais</title>
   </head>
   <body>
-    <div id="app"></div>
+    <header class="topo">
+      <a class="marca" href="#/materiais">Controle de materiais</a>
+      <div class="conta" id="conta" hidden>
+        <span id="usuario"></span>
+        <button id="sair" type="button" class="secundario">Sair</button>
+      </div>
+      <details class="menu" id="menu" hidden>
+        <summary>Menu</summary>
+        <nav aria-label="Principal">
+          <a href="#/militares" data-admin>Militares</a>
+          <a href="#/acessos" data-admin>Registro de acessos</a>
+          <a href="#/materiais/nova">Registrar materiais</a>
+          <a href="#/materiais">Materiais</a>
+        </nav>
+      </details>
+    </header>
+    <main id="app"></main>
+    <footer class="rodape">API: <span id="status-api">verificando...</span></footer>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

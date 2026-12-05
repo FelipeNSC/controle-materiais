@@ -59,3 +59,11 @@ Projeto da disciplina de Analíse e desenvolvimento de Sistemas da Universidade 
 \## Rota disponível
 
 \- `GET /api/health`: retorna o status da API
+
+## Banco de dados
+
+Requer MySQL 8.0.16 ou superior. Para criar o banco:
+
+```bash
+mysql -u root -p < database/schema.sql
+```
